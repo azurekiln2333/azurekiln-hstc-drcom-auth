@@ -1,0 +1,29 @@
+{
+  "id": "script-only-archive",
+  "name": "script-only-archive",
+  "title": "Prepare script-only repository for archival",
+  "description": "Remove legacy LuCI sources, IPK artifacts, and unrelated UI task snapshots while preserving standalone scripts and documenting archival use.",
+  "status": "in_progress",
+  "dev_type": null,
+  "scope": null,
+  "package": null,
+  "priority": "P2",
+  "creator": "lichengyu",
+  "assignee": "lichengyu",
+  "createdAt": "2026-10-25",
+  "completedAt": null,
+  "branch": "chore/script-only-archive",
+  "base_branch": "main",
+  "worktree_path": null,
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [],
+  "parent": null,
+  "relatedFiles": [],
+  "notes": "Implementation and independent review complete. All 11 offline tests, seven shell syntax checks, backup/relocation integrity, 14 preserved-file hashes, ignore cases, spec links, and diff whitespace checks passed. Awaiting the workflow one-shot product commit confirmation; do not include pre-existing source/test/tooling changes.",
+  "meta": {
+    "implementation_complete": true,
+    "review_passed": true
+  }
+}

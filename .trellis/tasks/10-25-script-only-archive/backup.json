@@ -1,0 +1,652 @@
+{
+  "archive": "D:\\MyNewProject\\drcom\\azurekiln-hstc-drcom-auth-luci-archive-20261025.zip",
+  "file_count": 159,
+  "verified": true,
+  "sha256": "fdc2f0469522c33421eb813c5707029ceac9094fd4c2ea5a8e798969b94d5845",
+  "manifest": {
+    "source_repository": "D:\\MyNewProject\\drcom\\azurekiln-hstc-drcom-auth",
+    "date": "2026-10-25",
+    "source_head": "db8a3c140908618e398100f99c872f80f1ae13c0",
+    "reason": "Legacy LuCI and misplaced UI-task archival before script-only cleanup",
+    "files": {
+      ".gitignore": {
+        "size": 9,
+        "sha256": "f664e29ba13a6135bb7bf8f7e4c51e380b0cd6266be561c046467e0accdcdaa5"
+      },
+      ".trellis/spec/backend/diagnostic-cas-accounts.md": {
+        "size": 4391,
+        "sha256": "0977ab7dcd8b909af99d9a51131931a70f756ecceb457d9389824ecb4ffc9615"
+      },
+      ".trellis/tasks/10-14-auth-page-linkage/check.jsonl": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      ".trellis/tasks/10-14-auth-page-linkage/implement.jsonl": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      ".trellis/tasks/10-14-auth-page-linkage/prd.md": {
+        "size": 557,
+        "sha256": "a1a8781eb146e49b5f844fa28ef506193becb6fdefc906d17a90730846643a32"
+      },
+      ".trellis/tasks/10-14-auth-page-linkage/task.json": {
+        "size": 747,
+        "sha256": "437904ca9848284a4c0529c863323b82c77068cfbc6574125c1ae0b5761e3032"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/AGENTS.md": {
+        "size": 1073,
+        "sha256": "6cacfe99748b435d0660c2463c697bc323d53798aecf3492283ca8eac1b29682"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/htdocs/luci-static/resources/hstc-drcom-auth/common.js": {
+        "size": 40819,
+        "sha256": "2045b5a7604b5a87d312427609acef371adc9b20315090db681f63668ca8e4f7"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/htdocs/luci-static/resources/view/hstc-drcom-auth/accounts.js": {
+        "size": 4624,
+        "sha256": "bdac82e4ea3c968b892ba36e7c605aa63655da95e19506c5fe85322827e983b0"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/htdocs/luci-static/resources/view/hstc-drcom-auth/diag.js": {
+        "size": 12647,
+        "sha256": "a2ba27fb991df1daa38cc5235a9780e3a369f9c750b0ebdaca7f6b36a71d76da"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/htdocs/luci-static/resources/view/hstc-drcom-auth/online.js": {
+        "size": 7382,
+        "sha256": "1f62e985c32ec6cdc02f5c0f7bbac74ff605a7363a2dfee7a23cc5f43c008ee5"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/htdocs/luci-static/resources/view/hstc-drcom-auth/settings.js": {
+        "size": 4055,
+        "sha256": "63f3e8f38d087c00802fa3e4f240808d553597ae11d9f910bd074151b13df020"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/Makefile": {
+        "size": 1991,
+        "sha256": "dab6c91255abb7a69a689549b055740ceeb256f3b825a987aa3a158163693970"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/etc/config/drcom_auth": {
+        "size": 485,
+        "sha256": "9710de36467ae09a009d15f2f1a4e35c7246a208c545f4278eafbcad43c3ee61"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/etc/init.d/drcom_auth": {
+        "size": 12073,
+        "sha256": "99cca7fb21a708a26f9387fa1f082dcff3d0db0192a9de7bda46901c2fee9ff1"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/auto_login_and_verify.sh": {
+        "size": 691,
+        "sha256": "02582f6830b8d0ce5a107e94a4b86bcc49d2f90568d85dde3423868df9dee384"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/cas_auth.sh": {
+        "size": 31803,
+        "sha256": "c08d6107923a4a5bc77aecfb92e759a4aac1e6343f162b1d853d64e17ac52872"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/check_connection.sh": {
+        "size": 1006,
+        "sha256": "61aa3b689fadfc27c304e6d90fe43d8027ee99b627e8f688c1a33472e91d7f8f"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/check_network.sh": {
+        "size": 1381,
+        "sha256": "d18686d1a57175174e5a3a002daca3c8db2c79e3e47c2c5587ecc2713652ae1c"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/config.sh.template": {
+        "size": 3902,
+        "sha256": "58602a03af6461822c9ffbec156032785b6dc8e4783fa586749b28e16869a18a"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/get_authorize_url.sh": {
+        "size": 1943,
+        "sha256": "560782608ead97040a9947fc0655a9d50c73cf2b4ae093d8828f64deb35a1c84"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/hscas_login.sh": {
+        "size": 9012,
+        "sha256": "09f4e6cc17e514c06bfb161c835196b724d9d0496f4e411262c7cb3567d43d60"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/drcom-auth/public_key.pem": {
+        "size": 445,
+        "sha256": "566d94f552e62d6c5a9339acea162c7feda1dcb455a288b290c855f7b8bd8499"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/luci/menu.d/luci-app-drcom-auth.json": {
+        "size": 824,
+        "sha256": "ce149a6a20cda3e559658c870f9591f2c4e0a71438570f46f1d4cbaaf906c267"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/root/usr/share/rpcd/acl.d/luci-app-drcom-auth.json": {
+        "size": 303,
+        "sha256": "0dd43e9b76f06eef3ab2a6cc6357ceeafff006e9883339f4107f1e142ce66a6c"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/openssl-shim.mjs": {
+        "size": 994,
+        "sha256": "5e8ef8b25f212bfde3be02320135472091070ffe4046d685662fa04c80fd3f03"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/package_ipk.ps1": {
+        "size": 7988,
+        "sha256": "8bb0936b77c332c8caa4cbd10050275c04bc8405ce869c41013a5cc9c7128591"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_accounts.sh": {
+        "size": 3411,
+        "sha256": "e6c507ebc9d88ae2d500fe42842a57802074c211869d5f100b50314253f50a4e"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_accounts_ui.cjs": {
+        "size": 1773,
+        "sha256": "820715d9305cd1f94bc85e02fc6fd3e89bb5fb63f6d32709061ff246833389ac"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_bad_credentials.cjs": {
+        "size": 5166,
+        "sha256": "bca7c23ba12076d8e8268c5996c2e940f76cfa7687bb992a0a44364c101e9037"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_cas_body.sh": {
+        "size": 1976,
+        "sha256": "88a88d5406802fa54df812bff5e2464c5affa2523f82bc88f56c42c6ac743d7d"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_cas_diag.sh": {
+        "size": 1627,
+        "sha256": "e857c822f10084104dc41cfbf3d5ca6b079d6a495512632a2fd10f10a8aad890"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_cas_ensure.sh": {
+        "size": 1877,
+        "sha256": "e4de85ea78283042e412d77004debab4c1467c129c0c4affd3580966cb3caa9f"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_cas_login.sh": {
+        "size": 2282,
+        "sha256": "36a3183c5f0a40dabc2850f2dbec3145b0eb498aa7bdd4ed25a46dfa281998e3"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_config_render.sh": {
+        "size": 2376,
+        "sha256": "568031f561776b4c6052d0cc99699d6a81b1dc0b0f61c9f6972960b90845a240"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_helpers_i18n.cjs": {
+        "size": 1827,
+        "sha256": "80dc0d18eb4ed59992d792fe7846bbbd88156322a4154acfe35f7ec5c18e7c03"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_hscas_401_marker.sh": {
+        "size": 4482,
+        "sha256": "9955052ce6e5da944ab78f2109c465a23f8dc1d0c62907e27bd8849de40140fc"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_iface_list.mjs": {
+        "size": 2780,
+        "sha256": "b42b580bf1d8e3c94c6c73e77bb8aac6da37c4c44ed155dcdd4e0f694928ec78"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_labels_real.cjs": {
+        "size": 1658,
+        "sha256": "8ac5d33ef18ca2083074d2acfe16f08336447ffa839a39d14492edf3501ecee0"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_modules.cjs": {
+        "size": 4337,
+        "sha256": "992b572f709ca7cb2e22b14f6fd8ee349c9b88667757b6af15b575479d3fbf79"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_notifications.cjs": {
+        "size": 2135,
+        "sha256": "3282b4b319b0ae249f30fcf6a493c2fb6f08db28502efbc87d354553897798df"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_params_reuse.sh": {
+        "size": 2344,
+        "sha256": "6587d129f11d18eebe8c3aaf55c277f15857c1a6afd1208280fd6e79b2847673"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_postinst.sh": {
+        "size": 2165,
+        "sha256": "0f71e3ded729391840cbac79ecc0ebba83fb2a8fc9a60b84da8e75f7141a2b79"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_session_state.sh": {
+        "size": 1518,
+        "sha256": "f470c1465477278748b9138656271afc398fee824378793371f0379a41421416"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_standalone_cas.mjs": {
+        "size": 4800,
+        "sha256": "429c52fb582dd54f49df46a832433c958247d2782b35cf315571539478cac22b"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_tabs.mjs": {
+        "size": 1962,
+        "sha256": "e6900aadcb4c080a28d1c84462c0128fc8cf36b1919283e6d91b27e4c0fd7183"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_url_normalize.sh": {
+        "size": 1252,
+        "sha256": "b9d637d35152c5511b4f5b276deff80975cd86b00ec5d2c1ca4fd63869b2a63e"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_urlencode.sh": {
+        "size": 756,
+        "sha256": "9f8c2c5ac491acf6faa3bd28b94dccacffc49ee3052eeb4ded5115626e710b18"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/baseline/scripts/test_wan_ip.cjs": {
+        "size": 1213,
+        "sha256": "bed69bf01382b988267f51c593c629cdeef94b4ac12b9d426d6d8832bf2d6ea1"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/check.jsonl": {
+        "size": 301,
+        "sha256": "2633e9ef2020b4c720e3e473990b5a14e25a275013458c39a689920a00a92c35"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/deploy-pi-brief.md": {
+        "size": 3615,
+        "sha256": "2382d5f6086cb4920e2a10bd18bd3023c46940549e8290caebc0492e588fe2f2"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/deploy-result.md": {
+        "size": 6862,
+        "sha256": "c234dc614cd699879b1ab69f7a88ba028dc3b972e0dae20a8b69071aa236f5a0"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/design.md": {
+        "size": 2072,
+        "sha256": "d377c44cb0815c67fa80ecfad65dee46ffd04a52df28b3e4af278ccab3429558"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/implement.jsonl": {
+        "size": 169,
+        "sha256": "ca07058865f633978bd1bb619b6a8d909af0514f5a3b5be09a04e32e58ad2bd8"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/implement.md": {
+        "size": 968,
+        "sha256": "aa60f40cb505b8edab70d2124787621907bdbb568ed776bea178c1b4a26a9fce"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/prd.md": {
+        "size": 3441,
+        "sha256": "75a75af47242f1b6299b477244a438945ce08771c667c61b775225f1345eec54"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/prepare_stage.py": {
+        "size": 583,
+        "sha256": "e5df0fc4ffd623b43098640dcb9f6187b5f4043f55d8a20fbca2d2c12fc70e25"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/research/account-flow.md": {
+        "size": 1453,
+        "sha256": "0553c48373c122ffd4e1f09469ce32c29811dab40f8cadbfd0f15e07623d607a"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/results.md": {
+        "size": 2466,
+        "sha256": "53979e804d206b8db5d9100449957f6ebbbbb0146428695b1c1f29d40c5dbd98"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/review_patch.py": {
+        "size": 3415,
+        "sha256": "9b164492399b8c04bfce7e54b60930795fc7dd8fdab72c6dada2fddab16a7c58"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/reviewed-files.json": {
+        "size": 1739,
+        "sha256": "143f3eeef218786ba5ca9916e47e9cc107650449490575a7dbaf83f36c310b28"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/reviewed.patch": {
+        "size": 40763,
+        "sha256": "4fde0b0d8095ec620b0dd46b0080c0c0efdc0d4dc0efaf55c34183c52109ac60"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/AGENTS.md": {
+        "size": 1073,
+        "sha256": "6cacfe99748b435d0660c2463c697bc323d53798aecf3492283ca8eac1b29682"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/htdocs/luci-static/resources/hstc-drcom-auth/common.js": {
+        "size": 41224,
+        "sha256": "464362142b3c5b21a886af2b0ef2d4e25114e5ed1d34ef71273cb44a3e8a8085"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/htdocs/luci-static/resources/view/hstc-drcom-auth/accounts.js": {
+        "size": 4624,
+        "sha256": "bdac82e4ea3c968b892ba36e7c605aa63655da95e19506c5fe85322827e983b0"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/htdocs/luci-static/resources/view/hstc-drcom-auth/diag.js": {
+        "size": 13988,
+        "sha256": "c6190300c32161256863f3e69b862716b53a745a2b14441241690fd9c84d71ea"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/htdocs/luci-static/resources/view/hstc-drcom-auth/online.js": {
+        "size": 7382,
+        "sha256": "1f62e985c32ec6cdc02f5c0f7bbac74ff605a7363a2dfee7a23cc5f43c008ee5"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/htdocs/luci-static/resources/view/hstc-drcom-auth/settings.js": {
+        "size": 4055,
+        "sha256": "63f3e8f38d087c00802fa3e4f240808d553597ae11d9f910bd074151b13df020"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/Makefile": {
+        "size": 1991,
+        "sha256": "dab6c91255abb7a69a689549b055740ceeb256f3b825a987aa3a158163693970"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/etc/config/drcom_auth": {
+        "size": 485,
+        "sha256": "9710de36467ae09a009d15f2f1a4e35c7246a208c545f4278eafbcad43c3ee61"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/etc/init.d/drcom_auth": {
+        "size": 13893,
+        "sha256": "37d33b7e23e18c328c1a6b4b98f44025ee7f4313684444b9b19545da031d546c"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/auto_login_and_verify.sh": {
+        "size": 691,
+        "sha256": "02582f6830b8d0ce5a107e94a4b86bcc49d2f90568d85dde3423868df9dee384"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/cas_auth.sh": {
+        "size": 31829,
+        "sha256": "736597877fd82b049fbb8308ce2307aa795d49cb445b123846b2f5256f1f4f5b"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/check_connection.sh": {
+        "size": 1006,
+        "sha256": "61aa3b689fadfc27c304e6d90fe43d8027ee99b627e8f688c1a33472e91d7f8f"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/check_network.sh": {
+        "size": 1381,
+        "sha256": "d18686d1a57175174e5a3a002daca3c8db2c79e3e47c2c5587ecc2713652ae1c"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/config.sh.template": {
+        "size": 3897,
+        "sha256": "4c3c0229fd2182e690d8820e270fd59d8bcd561b8e05c3db7500d313263c4315"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/get_authorize_url.sh": {
+        "size": 1943,
+        "sha256": "560782608ead97040a9947fc0655a9d50c73cf2b4ae093d8828f64deb35a1c84"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/hscas_login.sh": {
+        "size": 9012,
+        "sha256": "09f4e6cc17e514c06bfb161c835196b724d9d0496f4e411262c7cb3567d43d60"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/drcom-auth/public_key.pem": {
+        "size": 445,
+        "sha256": "566d94f552e62d6c5a9339acea162c7feda1dcb455a288b290c855f7b8bd8499"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/luci/menu.d/luci-app-drcom-auth.json": {
+        "size": 824,
+        "sha256": "ce149a6a20cda3e559658c870f9591f2c4e0a71438570f46f1d4cbaaf906c267"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/root/usr/share/rpcd/acl.d/luci-app-drcom-auth.json": {
+        "size": 303,
+        "sha256": "0dd43e9b76f06eef3ab2a6cc6357ceeafff006e9883339f4107f1e142ce66a6c"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/openssl-shim.mjs": {
+        "size": 994,
+        "sha256": "5e8ef8b25f212bfde3be02320135472091070ffe4046d685662fa04c80fd3f03"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/package_ipk.ps1": {
+        "size": 7988,
+        "sha256": "8bb0936b77c332c8caa4cbd10050275c04bc8405ce869c41013a5cc9c7128591"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_accounts.sh": {
+        "size": 3411,
+        "sha256": "e6c507ebc9d88ae2d500fe42842a57802074c211869d5f100b50314253f50a4e"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_accounts_ui.cjs": {
+        "size": 1773,
+        "sha256": "820715d9305cd1f94bc85e02fc6fd3e89bb5fb63f6d32709061ff246833389ac"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_bad_credentials.cjs": {
+        "size": 5166,
+        "sha256": "bca7c23ba12076d8e8268c5996c2e940f76cfa7687bb992a0a44364c101e9037"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_cas_account_isolation.cjs": {
+        "size": 10247,
+        "sha256": "c702570a62aaad2fb72051a33e6bb5e8fad808177ad96a9a1bda241ea698f29b"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_cas_account_isolation.sh": {
+        "size": 10030,
+        "sha256": "3f6b8903d4435ebf1d262610b0802f351d123cbe6d14fd8b6f062d24a0a93045"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_cas_body.sh": {
+        "size": 1976,
+        "sha256": "88a88d5406802fa54df812bff5e2464c5affa2523f82bc88f56c42c6ac743d7d"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_cas_diag.sh": {
+        "size": 1627,
+        "sha256": "e857c822f10084104dc41cfbf3d5ca6b079d6a495512632a2fd10f10a8aad890"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_cas_ensure.sh": {
+        "size": 1877,
+        "sha256": "e4de85ea78283042e412d77004debab4c1467c129c0c4affd3580966cb3caa9f"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_cas_login.sh": {
+        "size": 2282,
+        "sha256": "36a3183c5f0a40dabc2850f2dbec3145b0eb498aa7bdd4ed25a46dfa281998e3"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_config_render.sh": {
+        "size": 2560,
+        "sha256": "233c1aee281a6b8c7c551d8220d0b0edacca1650b680cdc8f8debf6e8bda189f"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_helpers_i18n.cjs": {
+        "size": 1827,
+        "sha256": "80dc0d18eb4ed59992d792fe7846bbbd88156322a4154acfe35f7ec5c18e7c03"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_hscas_401_marker.sh": {
+        "size": 4482,
+        "sha256": "9955052ce6e5da944ab78f2109c465a23f8dc1d0c62907e27bd8849de40140fc"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_iface_list.mjs": {
+        "size": 2780,
+        "sha256": "b42b580bf1d8e3c94c6c73e77bb8aac6da37c4c44ed155dcdd4e0f694928ec78"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_labels_real.cjs": {
+        "size": 1658,
+        "sha256": "8ac5d33ef18ca2083074d2acfe16f08336447ffa839a39d14492edf3501ecee0"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_modules.cjs": {
+        "size": 4337,
+        "sha256": "992b572f709ca7cb2e22b14f6fd8ee349c9b88667757b6af15b575479d3fbf79"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_notifications.cjs": {
+        "size": 2135,
+        "sha256": "3282b4b319b0ae249f30fcf6a493c2fb6f08db28502efbc87d354553897798df"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_params_reuse.sh": {
+        "size": 2344,
+        "sha256": "6587d129f11d18eebe8c3aaf55c277f15857c1a6afd1208280fd6e79b2847673"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_postinst.sh": {
+        "size": 2165,
+        "sha256": "0f71e3ded729391840cbac79ecc0ebba83fb2a8fc9a60b84da8e75f7141a2b79"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_session_state.sh": {
+        "size": 1518,
+        "sha256": "f470c1465477278748b9138656271afc398fee824378793371f0379a41421416"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_standalone_cas.mjs": {
+        "size": 4800,
+        "sha256": "429c52fb582dd54f49df46a832433c958247d2782b35cf315571539478cac22b"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_tabs.mjs": {
+        "size": 1962,
+        "sha256": "e6900aadcb4c080a28d1c84462c0128fc8cf36b1919283e6d91b27e4c0fd7183"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_url_normalize.sh": {
+        "size": 1252,
+        "sha256": "b9d637d35152c5511b4f5b276deff80975cd86b00ec5d2c1ca4fd63869b2a63e"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_urlencode.sh": {
+        "size": 756,
+        "sha256": "9f8c2c5ac491acf6faa3bd28b94dccacffc49ee3052eeb4ded5115626e710b18"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/staged/scripts/test_wan_ip.cjs": {
+        "size": 1213,
+        "sha256": "bed69bf01382b988267f51c593c629cdeef94b4ac12b9d426d6d8832bf2d6ea1"
+      },
+      ".trellis/tasks/10-15-diagnostic-cas-account-isolation/task.json": {
+        "size": 775,
+        "sha256": "5f6123a910a2e67794dd8c56afbc88461cd97e1f9287eb92e48969972342e61c"
+      },
+      ".trellis/workspace/lichengyu/journal-1.md": {
+        "size": 1634,
+        "sha256": "8b9dc0d75542ab3f4443511d953bc7c62e06e97e1d0337ab1f0aa7e4c624a033"
+      },
+      "CAS_AUTH_RESEARCH.md": {
+        "size": 13472,
+        "sha256": "b44cb8ad6e0cec0b23f3137cfded1087d524d9fb8259e389b71180e92673d6a6"
+      },
+      "openwrt/luci-app-drcom-auth/htdocs/luci-static/resources/view/drcom-auth-v114.js": {
+        "size": 14505,
+        "sha256": "856090116281b54671af6d04752b6f0177d60268a4e5e858156a5c74f0cb520f"
+      },
+      "openwrt/luci-app-drcom-auth/Makefile": {
+        "size": 834,
+        "sha256": "33034dbc865f937a9d7d377a77664da5768a3dff83ace67689cfce115bc1d7c2"
+      },
+      "openwrt/luci-app-drcom-auth/root/etc/config/drcom_auth": {
+        "size": 485,
+        "sha256": "9710de36467ae09a009d15f2f1a4e35c7246a208c545f4278eafbcad43c3ee61"
+      },
+      "openwrt/luci-app-drcom-auth/root/etc/init.d/drcom_auth": {
+        "size": 5052,
+        "sha256": "e39288fdc79c25c66250d422e254ebcf52da2d8e21b440f2267487e9944c4ba0"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/drcom-auth/auto_login_and_verify.sh": {
+        "size": 483,
+        "sha256": "78d4e41b2111ac2ef4ce5f053d524daea749e45d8f5377a6766b241d28b423bb"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/drcom-auth/check_connection.sh": {
+        "size": 543,
+        "sha256": "7737e012de93a6dcbaafaa6a102277ea61f7076c66f90decf887cbe149951eb7"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/drcom-auth/check_network.sh": {
+        "size": 606,
+        "sha256": "9723f913f4e14eba1f7bc0326d048964b5e690d9bb2c78cdb9da34cec3fbb0e7"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/drcom-auth/get_authorize_url.sh": {
+        "size": 1641,
+        "sha256": "91cbe73ae2ab3db5c29c928dfd14ceeaf1a3b97845243e091e1ff94509d26cf9"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/drcom-auth/hscas_login.sh": {
+        "size": 5139,
+        "sha256": "d4897ebd54ec45ebf617ac3df20f0f622bede22059c67fb8a1278bfbc53c2b05"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/drcom-auth/public_key.pem": {
+        "size": 445,
+        "sha256": "566d94f552e62d6c5a9339acea162c7feda1dcb455a288b290c855f7b8bd8499"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/luci/menu.d/luci-app-drcom-auth.json": {
+        "size": 182,
+        "sha256": "ca7e4d58b81b34688c2deddca4a646d7d9fca5a780fa261572dcaa54ca970f1c"
+      },
+      "openwrt/luci-app-drcom-auth/root/usr/share/rpcd/acl.d/luci-app-drcom-auth.json": {
+        "size": 303,
+        "sha256": "0dd43e9b76f06eef3ab2a6cc6357ceeafff006e9883339f4107f1e142ce66a6c"
+      },
+      "openwrt/package_ipk.ps1": {
+        "size": 8678,
+        "sha256": "72edc9bad227c44599d3fc4480551439bc81f449eed013cab8879b51fc466f0b"
+      },
+      "openwrt/README.md": {
+        "size": 853,
+        "sha256": "f9e1c8f552851702b15679818efe2b789be58f806c383d485f6ccb23d39d087b"
+      },
+      "README.md": {
+        "size": 2247,
+        "sha256": "02894877f993a1b86de638d2d10583dc12d55951dec5bc919dd60064ebb25ab2"
+      },
+      "release/ipk-debug/control.tar.gz": {
+        "size": 552,
+        "sha256": "4957cce370eff771f766b82de0bbeaaadef41390be9d9e999271155ca4d01a5d"
+      },
+      "release/ipk-debug/data.tar.gz": {
+        "size": 9086,
+        "sha256": "655d448202de99cdd69d2ea05e82f4c2046fe286de4daf5210e1f7e4138f8ec7"
+      },
+      "release/ipk-debug/debian-binary": {
+        "size": 4,
+        "sha256": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402"
+      },
+      "release/luci-app-drcom-auth_1.0.15-1_all.ipk": {
+        "size": 7301,
+        "sha256": "00bdb52d3c0975d8b26514bf73dd21bf6058d897a59b77fa0ca401f5236b314b"
+      },
+      "release/luci-app-drcom-auth_1.0.15-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "96adeb0092a517590ec08a8e83f4234971a974ebaa64e4c0f60093e5110631e8"
+      },
+      "release/luci-app-drcom-auth_1.0.16-1_all.ipk": {
+        "size": 7751,
+        "sha256": "8452284fa2728f6f412751ebfa1736954447e3feda22591b7f2356d2a4e82e8c"
+      },
+      "release/luci-app-drcom-auth_1.0.16-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "b6c3132e7d7d8791bd2a45ca75d4fc1323f8b81e105fe95557a56e48f2eb17ca"
+      },
+      "release/luci-app-drcom-auth_1.0.17-1_all.ipk": {
+        "size": 8645,
+        "sha256": "c8824cd9ca7a033187f5abfdc1df47920385a8b2e8bd3223f9d889feaf7bd8ba"
+      },
+      "release/luci-app-drcom-auth_1.0.17-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "4136f0cb92bc971c60c5943578c34c2f936082e1baa6bcbed5fa7b086f357515"
+      },
+      "release/luci-app-drcom-auth_1.0.18-1_all.ipk": {
+        "size": 8671,
+        "sha256": "f34311074346511276525f12a1806f6c3abe532b3d363468cd9709ccfef46dff"
+      },
+      "release/luci-app-drcom-auth_1.0.18-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "a74af8a494915750b234b19cc00a54e060d873d42cee62a93a6471ba2beadcb5"
+      },
+      "release/luci-app-drcom-auth_1.0.19-1_all.ipk": {
+        "size": 8785,
+        "sha256": "fd66fefdaad9ac1956524ff4dc905a042f1068556962596945c6e87459c1f4bc"
+      },
+      "release/luci-app-drcom-auth_1.0.19-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "4c4095e05cb374b26c0f96f0b451e58dfba33426cbadbdf614a2e189c5970b20"
+      },
+      "release/luci-app-drcom-auth_1.0.20-1_all.ipk": {
+        "size": 8792,
+        "sha256": "af58a6736b4e65fef7c12d8f47c42b97c59dd244fc5474ae292700d88fe91e64"
+      },
+      "release/luci-app-drcom-auth_1.0.20-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "c10e3ca00b2d07ba4ed5e26eb800b0924072bb5ebbe5297c54befbc59e5bca35"
+      },
+      "release/luci-app-drcom-auth_1.0.21-1_all.ipk": {
+        "size": 8962,
+        "sha256": "2ddcc18496e9e039872da642e1e4cccf5d2cc68fbe7962a63eaf1713741818e3"
+      },
+      "release/luci-app-drcom-auth_1.0.21-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "15d0150a147dc97e69a272335d0cae3d1da36de2acdf6f3316f3666beb36f248"
+      },
+      "release/luci-app-drcom-auth_1.0.22-1_all.ipk": {
+        "size": 9864,
+        "sha256": "41dfe57b35dd25e466f032dfb1a7cfea9c461393cdae8f2e03e1a5140984c7e6"
+      },
+      "release/luci-app-drcom-auth_1.0.22-1_all.ipk.sha256.txt": {
+        "size": 104,
+        "sha256": "4633a564bca30c6ed0de9f702833ccc59d2cfd324f0a7216ce0bf010866ac0ac"
+      },
+      "release/verify-ipk/control/conffiles": {
+        "size": 23,
+        "sha256": "594a9d111a1e8126e6c6887be327e429c8658bd4829ac40f8328089646a03ed9"
+      },
+      "release/verify-ipk/control/control": {
+        "size": 218,
+        "sha256": "75de57c99dae87ab7b33575319181c719be28d63f5203b6cf2c26dfde1067280"
+      },
+      "release/verify-ipk/control/postinst": {
+        "size": 160,
+        "sha256": "fd63f8c03ce46dd7e89f6388f972df25209957765d90cfdb585d0209c698b977"
+      },
+      "release/verify-ipk/control.tar.gz": {
+        "size": 426,
+        "sha256": "88ae53dd942c29aa7d650da33aa6faf202e93f9e1e8c821878eaf68a3c1dc487"
+      },
+      "release/verify-ipk/data/etc/config/drcom_auth": {
+        "size": 585,
+        "sha256": "9726809674824364de40b953ce4e2de916a304a59dccd7e8083f7c0fa2edbd47"
+      },
+      "release/verify-ipk/data/etc/init.d/drcom_auth": {
+        "size": 3966,
+        "sha256": "4790f97e32285b9bf64b394f3302b5fa751bb46d7e8dfca30785568cd3226006"
+      },
+      "release/verify-ipk/data/usr/share/drcom-auth/auto_login_and_verify.sh": {
+        "size": 1624,
+        "sha256": "77e1fc22892ac80f189a3c8284b97fc6fe36f8b9ef5ca8b2fced02b853a6127c"
+      },
+      "release/verify-ipk/data/usr/share/drcom-auth/check_connection.sh": {
+        "size": 462,
+        "sha256": "476bf410bf5aac591ce568da78eaffdd94d61da9741aebc89acf0b998ed46a1f"
+      },
+      "release/verify-ipk/data/usr/share/drcom-auth/check_network.sh": {
+        "size": 529,
+        "sha256": "3b597a26ba224745b8b9277d827f97d8519e1255add2bb00e0a17d1bb654069f"
+      },
+      "release/verify-ipk/data/usr/share/drcom-auth/hscas_login.sh": {
+        "size": 1867,
+        "sha256": "216d136cb8521aa9de8e85cbd97bec67f0c157790f54a77ce2b14c286a8644dc"
+      },
+      "release/verify-ipk/data/usr/share/luci/menu.d/luci-app-drcom-auth.json": {
+        "size": 182,
+        "sha256": "3eb977179fe94547a9851e7001dd4f34c0cdb45a7e1e394665f30d13da9a5ed2"
+      },
+      "release/verify-ipk/data/usr/share/rpcd/acl.d/luci-app-drcom-auth.json": {
+        "size": 303,
+        "sha256": "0dd43e9b76f06eef3ab2a6cc6357ceeafff006e9883339f4107f1e142ce66a6c"
+      },
+      "release/verify-ipk/data/www/luci-static/resources/view/drcom-auth.js": {
+        "size": 3954,
+        "sha256": "aa09476bf4341da90c60bade02260a6aabad2012eb641d5d7651a1eee18ae714"
+      },
+      "release/verify-ipk/data.tar.gz": {
+        "size": 4811,
+        "sha256": "0a26c57e012c4c3dafca6b38975527b7343ac4cd095b15a746910ee7fb6d7729"
+      },
+      "release/verify-ipk/debian-binary": {
+        "size": 4,
+        "sha256": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402"
+      }
+    }
+  },
+  "expanded_archive": "D:/MyNewProject/drcom/azurekiln-hstc-drcom-auth-luci-metadata-20261025",
+  "metadata_cleanup": "Moved outside the repository after recursive deletion was rejected by automatic review. Original files remain recoverable both as expanded directories and in the verified ZIP."
+}

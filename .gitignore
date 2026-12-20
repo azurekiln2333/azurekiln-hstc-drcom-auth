@@ -1,1 +1,29 @@
-config.sh
+# Private configuration and runtime output
+/config.sh
+/info/
+/logs/
+/responses/
+
+# Legacy package sources and build output
+/openwrt/
+/release/
+*.ipk
+*.ipk.sha256.txt
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Agent tooling directories (globally mounted, not tracked)
+/.agent/
+/.agents/
+/.claude/
+/.codebuddy/
+/.codex/
+/.cursor/
+/.dsh/
+/.gemini/
+/.opencode/
+/.pi/
+/.trae/
+/.zcode/

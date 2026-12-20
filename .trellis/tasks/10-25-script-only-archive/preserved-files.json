@@ -1,0 +1,16 @@
+{
+  ".gitattributes": "c36399e82bf82445bea9bddc126eac912aebfd43633e29e255aa6f1e16e7f595",
+  "auto_login_and_verify.sh": "df2803eed9eaf65fc5639f873a7e2953352e571a1fd23663e7ba1b12427c7062",
+  "check_connection.sh": "2563aecd2d90ef06cb73fd2677944196483337607e58f37bfcb35b16d7988e98",
+  "check_loop.sh": "fabe30030315c866e7ba66bd0300dca17f65f601896aeb550ede2e45c94a9b10",
+  "check_network.sh": "0a652d6f68825cd25e67e4edc1270360dba9ab9cadfead42b0b9e901ac532c05",
+  "config.sh": "298fc8f2e23b32eaec73ea8db413356e77d58ad080188b47d6597e5e7d765515",
+  "config_example.sh": "3d4f01aab66babd0834678450ff0414a2a574fb0ee4e8ad918c03fbcb9424da2",
+  "get_auth_url.sh": "0dad39dfed21841d88e88aca408a5e9aec329eb7df909feead94f6e40701ffc4",
+  "hscas_login.sh": "2107778ba7882ab65599216d83d044517aefdf05535be5f5cf5137b2aee9ccd8",
+  "origin/a40.js": "ff2bc76f12cdf17150094d8b115ec43cd891a60b981680fcd6664085ca694ab6",
+  "origin/a41.js": "5209501df3c2afbed99de7dd6405ad71f21a9f4540aa927ef42b055e78937cf9",
+  "origin/a75.js": "def3c810d3c5a47d83675a8d77fcd017f62f444624e4ae08eed6164612c81822",
+  "origin/drcom.config.txt": "b817de1ef690de3943b0b4a7121c58be50dcbdb8a585afa9f111df4730127f01",
+  "tests/test_auth_flow.py": "1db0f762f3b60f77fd36df1f5e25a1fc3b3a9e5b8323573afdbdd8c7c45a8772"
+}

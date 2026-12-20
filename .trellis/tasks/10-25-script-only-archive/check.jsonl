@@ -1,0 +1,3 @@
+{"file":".trellis/tasks/10-25-script-only-archive/research/archive-scope.md","reason":"Scope, byte preservation, artifact cleanup and backup validation"}
+{"file":".trellis/spec/guides/index.md","reason":"Review actual data flow and avoid speculative behavior changes"}
+{"file":".trellis/spec/backend/directory-structure.md","reason":"Current standalone repository boundaries and validation contracts"}

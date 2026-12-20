@@ -25,8 +25,7 @@ HSCAS_LOGIN_URL="$HSCAS_URL/cas/login"
 
 # 网页授权链接参数
 EPORTAL_API="http://$DRCOM_SERVER_IP:801/eportal/portal"
-AUTHORIZATION_API="http://192.168.2.34:801/eportal/portal/cas/create"   # page.portal_api + 'cas/create'
-output_status "$LOG_FILE" "Authorization api: $AUTHORIZATION_API"
+AUTHORIZATION_API="$EPORTAL_API/cas/create"   # page.portal_api + 'cas/create'
 
 LOGIN_METHOD="1"                                # page.login_method
 TERM_IP="$WAN_IP_ADDRESS"                        # term.ip
@@ -71,12 +70,15 @@ CHECK_LOGIN_CONTENT="$RESPONSE_DIR/check_hotspot_content.html"
 output_status() {
     local LOG_FILE="$1" # 接收日志文件路径作为第一个参数
     local message="$2"  # 接收消息内容作为第二个参数
+    mkdir -p "$(dirname "$LOG_FILE")"
     # 输出到日志文件并显示在控制台
     echo "$(date): $message" | tee -a "$LOG_FILE"
     # 使用 logger 发送日志到系统日志
     logger "hstc: $(date): $message"
 }
 
+mkdir -p "$COOKIE_DIR" "$RESPONSE_DIR"
+output_status "$LOG_FILE" "Authorization api: $AUTHORIZATION_API"
 output_status "$LOG_FILE" "Current directory: $SCRIPT_DIR"
 output_status "$LOG_FILE" "Current User-Agent: $USER_AGENT"
 output_status "$LOG_FILE" "Current WAN PORT: $WAN_PORT"
