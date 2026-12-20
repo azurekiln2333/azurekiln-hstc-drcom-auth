@@ -1,1 +1,0 @@
-00bdb52d3c0975d8b26514bf73dd21bf6058d897a59b77fa0ca401f5236b314b *luci-app-drcom-auth_1.0.15-1_all.ipk
